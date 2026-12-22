@@ -280,7 +280,7 @@ function questionDone() {
   }
   setTimeout(() => {
     if (G === mine && !mine.ended) nextQuestion();
-  }, 900);
+  }, 5000);
 }
 
 function finish(reason, bonusOverride) {
